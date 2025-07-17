@@ -1,6 +1,10 @@
 ## DOCUMENT
 
 ## CONVENTION
+- 🗂️ [패키지 구조 컨벤션](https://github.com/MapChillE/uble-be/wiki/CONVENTION#-package-structure-)
+- ⚙️ [GIT 컨벤션](https://github.com/MapChillE/uble-be/wiki/CONVENTION#-git-)
+- 💻 [CODE 컨벤션](https://github.com/MapChillE/uble-be/wiki/CONVENTION#-code-)
+
 
 ## STUDY
 
