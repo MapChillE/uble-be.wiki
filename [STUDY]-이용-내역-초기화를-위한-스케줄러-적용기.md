@@ -1,4 +1,4 @@
-**✏️ 작성자:** @Yyang-YE
+✏️ 작성자: [@Yyang-YE](https://github.com/Yyang-YE)
 
 <br>
 
